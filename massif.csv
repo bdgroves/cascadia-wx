@@ -1,5 +1,5 @@
 massif,stations,swe_in,swe_median_in,swe_pct,class,wy_precip_in,wy_precip_median_in,wy_precip_pct,last_wy_peak_sum_in,last_wy_median_peak_sum_in,last_wy_peak_pct
-RAINIER,4,6.8,20.6,33,UNDER 50%,26.4,57.5,46,111.5,200.8,56
-OLYMPICS,3,6.9,12.7,54,50-69%,61.8,63.9,97,51.8,112.2,46
-CASCADES,5,3.9,18.4,21,UNDER 50%,63.4,133.2,48,98.7,194.6,51
-ALL,12,17.6,51.7,34,UNDER 50%,151.6,254.6,60,262.0,507.6,52
+RAINIER,4,6.8,21.7,31,UNDER 50%,26.7,59.4,45,111.5,200.8,56
+OLYMPICS,3,6.9,13.4,51,50-69%,61.9,64.3,96,51.8,112.2,46
+CASCADES,5,3.8,20.0,19,UNDER 50%,63.5,136.1,47,98.7,194.6,51
+ALL,12,17.5,55.1,32,UNDER 50%,152.1,259.8,59,262.0,507.6,52
