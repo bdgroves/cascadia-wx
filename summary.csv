@@ -1,33 +1,33 @@
 key,value
 version,CASCADIA-WX V3.0
-run_utc,2026-11-29 22:11
-pacific_date,2026-11-29
+run_utc,2026-11-30 13:48
+pacific_date,2026-11-30
 water_year,2027
 return_code,0
 balloon_sites,4
 balloon_sites_current,4
-sounding_valid_utc,2026-11-29T12:00Z
-freezing_level_ft,8742
-freezing_vs_normal,ABOVE
+sounding_valid_utc,2026-11-30T12:00Z
+freezing_level_ft,6867
+freezing_vs_normal,NORMAL
 freezing_normal_p50,4272
-wetbulb_zero_ft,8148
-snow_level_ft,7742
-pw_mm,21.1
-pw_vs_normal,MUCH ABOVE
-ivt,109
-ivt_from,SW
+wetbulb_zero_ft,6735
+snow_level_ft,5867
+pw_mm,18.5
+pw_vs_normal,ABOVE
+ivt,210
+ivt_from,SE
 ar_category,NONE
-t850_c,6.6
-free_air_lapse_c_km,5.27
-w700,SW 22 kt
+t850_c,5.6
+free_air_lapse_c_km,6.73
+w700,SE 20 kt
 snow,yes
-data_date,2026-11-28
+data_date,2026-11-29
 stations,12
 stations_reporting,12
-region_swe_pct,32
+region_swe_pct,30
 region_class,UNDER 50%
 region_precip_pct,59
 last_wy_peak_pct,52
-mountain_lapse_c_km,3.36
-mountain_lapse_r2,0.29
+mountain_lapse_c_km,0.02
+mountain_lapse_r2,0.00
 messages,0
