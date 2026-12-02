@@ -1,5 +1,5 @@
 ====================================================================================================================================
-CASCADIA-WX V3.0                     PACIFIC NORTHWEST UPPER AIR AND SNOWPACK                             RUN 2026-12-01 21:13 UTC
+CASCADIA-WX V3.0                     PACIFIC NORTHWEST UPPER AIR AND SNOWPACK                             RUN 2026-12-02 13:08 UTC
                                      QUILLAYUTE - SALEM - MEDFORD - SPOKANE   RAINIER - OLYMPICS - CASCADES
 WATER YEAR 2027                                                    NORMALS: 1991-2020 (BALLOONS AND NRCS)
 ====================================================================================================================================
@@ -9,10 +9,10 @@ SECTION I    THE AIR NOW    LATEST WEATHER BALLOON AT EACH SITE, AGAINST 1991-20
 SITE         BALLOON         FREEZING   NORMAL RANGE  VS NORMAL     SNOW LVL     PW  VS NORMAL       IVT  RIVER         700 HPA WIND
                                    FT    25TH-75TH FT                    FT     MM               KG/M/S
 ------------------------------------------------------------------------------------------------------------------------------------
-Quillayute   2026-12-01T12Z      4249    2955-6837    NORMAL            3249   15.7  NORMAL           133  NONE          SW 18 KT
-Salem        2026-12-01T12Z      4591    3203-7740    NORMAL            3591   15.4  NORMAL            90  NONE          WSW 17 KT
-Medford      2026-12-01T12Z      5686    3440-8683    NORMAL            4686   15.8  ABOVE             38  NONE          W 13 KT
-Spokane      2026-12-01T12Z      6333    2388-4215    ABOVE             5333   12.9  ABOVE            171  NONE          WSW 24 KT
+Quillayute   2026-12-02T00Z      3645    2909-6798    NORMAL            2645   13.6  NORMAL           120  NONE          WSW 19 KT
+Salem        2026-12-02T00Z      4310    3121-7709    NORMAL            3310    9.8  BELOW             50  NONE          NW 16 KT
+Medford      2026-12-02T00Z      5542    3325-8649    NORMAL            4542    9.7  NORMAL            37  NONE          NNE 22 KT
+Spokane      2026-12-02T00Z      5164    2388-4104    ABOVE             4164   10.4  NORMAL            82  NONE          WSW 18 KT
 ------------------------------------------------------------------------------------------------------------------------------------
   VS NORMAL: BELOW THE 10TH PERCENTILE IS MUCH BELOW, 25TH-75TH IS NORMAL, ABOVE THE 90TH IS MUCH ABOVE, FOR BALLOONS
   WITHIN 7 DAYS OF THE DATE, 1991-2020. SNOW LEVEL: 1000 FT BELOW FREEZING, THE NWS RULE OF THUMB.
@@ -20,29 +20,31 @@ Spokane      2026-12-01T12Z      6333    2388-4215    ABOVE             5333   1
 
 SECTION II   THE COAST, LEVEL BY LEVEL    QUILLAYUTE, WA (KUIL, WMO 72797)
 
-  BALLOON 2026-12-01T12:00Z
+  BALLOON 2026-12-02T00:00Z
     LEVEL     HEIGHT    TEMP   DEWPT  WETBULB    Q G/KG    WIND
       HPA         FT       C       C        C
-      SFC        203     8.2     7.3      7.7      6.39    WSW 8 KT
-      925       2274     4.2     3.0      3.6      5.11    W 21 KT
-      850       4511    -0.3    -0.6     -0.4      4.29    W 18 KT
-      700       9528    -8.9    -9.3     -9.0      2.70    SW 18 KT
-      500      17913   -21.3   -40.3    -23.6      0.23    SW 19 KT
-      300      29528   -50.9   -56.9    -51.1      0.06    SW 22 KT
+      SFC        203     8.0     6.0      7.0      5.81    W 2 KT
+     1000        331     7.8     5.6      6.7      5.68    WNW 6 KT
+      925       2428     3.2     1.0      2.2      4.43    WNW 17 KT
+      850       4656    -1.9    -2.6     -2.2      3.70    W 15 KT
+      700       9649    -8.1   -27.1    -12.0      0.59    WSW 19 KT
+      500      18077   -17.5   -23.5    -18.9      1.15    NW 30 KT
+      300      29921   -44.9   -64.9    -45.4      0.02    NW 49 KT
 
 SECTION III  ATMOSPHERIC RIVERS, WATER YEAR 2027 (SINCE OCT 1)
 
 SITE         BALLOONS   AT AR STRENGTH   STRONGEST IVT  WHEN               STRENGTH
 ----------------------------------------------------------------------------------------------------
-Quillayute         120               25            837  2026-11-08T00:00Z  STRONG
-Salem              118               24            824  2026-11-26T12:00Z  STRONG
-Medford            124               11            408  2026-11-27T00:00Z  WEAK
-Spokane            123                8            449  2026-11-08T12:00Z  WEAK
+Quillayute         121               25            837  2026-11-08T00:00Z  STRONG
+Salem              119               24            824  2026-11-26T12:00Z  STRONG
+Medford            125               11            408  2026-11-27T00:00Z  WEAK
+Spokane            124                8            449  2026-11-08T12:00Z  WEAK
   ONE BALLOON IS ONE MOMENT AT ONE PLACE; THE OFFICIAL AR SCALE ALSO WEIGHS HOW LONG A RIVER LASTS.
 
 SECTION IV   RECENT BALLOONS    FREEZING LEVEL (FT) AND IVT (KG/M/S)
 
   BALLOON                    Quillayute               Salem             Medford             Spokane
+  2026-12-02T00:00        3645     120        4310      50        5542      37        5164      82
   2026-12-01T12:00        4249     133        4591      90        5686      38        6333     171
   2026-12-01T00:00        6173     149        5758     354        7001     195        6430     295
   2026-11-30T12:00        6867     210        7069     554        7512     382        6956     137
@@ -50,40 +52,39 @@ SECTION IV   RECENT BALLOONS    FREEZING LEVEL (FT) AND IVT (KG/M/S)
   2026-11-29T12:00        8742     109        8953     235                  --                  --
   2026-11-29T00:00        8893      48       10957     112       11976     131        4019      33
   2026-11-28T12:00        7808      53       10071      46       10692     221        2447      78
-  2026-11-28T00:00        4847     121        8136     489        9737     381        5504     148
 
 SECTION V    TEMPERATURE WITH HEIGHT
 
-  FREE AIR 850-700 HPA, Quillayute   ....  5.62 C PER KM
-  FREE AIR 850-700 HPA, Salem        ....  5.62 C PER KM
-  FREE AIR 850-700 HPA, Medford      ....  5.12 C PER KM
-  FREE AIR 850-700 HPA, Spokane      ....  5.63 C PER KM
-  MOUNTAIN SURFACE (SNOTEL FIT) ..........  2.45 C PER KM   R-SQUARED 0.08   STATIONS 12   FOR 2026-11-30
+  FREE AIR 850-700 HPA, Quillayute   ....  4.07 C PER KM
+  FREE AIR 850-700 HPA, Salem        ....  4.18 C PER KM
+  FREE AIR 850-700 HPA, Medford      ....  4.07 C PER KM
+  FREE AIR 850-700 HPA, Spokane      ....  7.65 C PER KM
+  MOUNTAIN SURFACE (SNOTEL FIT) ..........  5.66 C PER KM   R-SQUARED 0.73   STATIONS 12   FOR 2026-12-01
   DRY ADIABATIC IS 9.8 C PER KM; THE STANDARD ATMOSPHERE 6.5.
 
 SECTION VI   SNOWPACK    NRCS SNOTEL, 12 STATIONS, AGAINST NRCS 1991-2020 MEDIANS
 
-  DATA FOR 2026-11-30
+  DATA FOR 2026-12-01
 STATION          MASSIF     ELEV    SWE  MEDIAN   %MED  7-DAY   DEPTH   WY PRECIP  MEDIAN   %MED   TAVG  STATUS
 ------------------------------------------------------------------------------------------------------------------------------------
-Paradise         RAINIER    5150     2.0     9.6     21    1.1       4       14.9    29.8     50    1.5  OK
-Cayuse Pass      RAINIER    5260     1.9     7.3     26    1.1       6         --    18.0     --    1.9  OK
-Burnt Mountain   RAINIER    4160     0.1     1.4      7   -0.1       0        8.8    18.3     48    4.3  OK
-Corral Pass      RAINIER    5810     3.4     6.8     50    2.3      11        6.4    14.6     44    1.0  OK
-Dungeness        OLYMPICS   3990     0.0     1.6      0   -1.1       0       17.0    12.4    137    4.9  OK
-Buckinghorse     OLYMPICS   4850     4.1     9.7     42    1.6      10       34.1    34.9     98    3.5  OK
-Waterhole        OLYMPICS   5010     1.2     5.4     22    0.1       1       15.7    17.7     89    3.0  OK
-Olallie Meadows  CASCADES   4010     1.2     5.8     21    0.6       2       11.8    33.5     35    0.6  OK
-Stevens Pass     CASCADES   3940     2.1     5.0     42    2.0       7       11.9    26.2     45   -0.1  OK
-Stampede Pass    CASCADES   3850     0.6     4.9     12    0.4       3       10.2    21.8     47   -0.1  OK
-Elbow Lake       CASCADES   3050     0.3     3.3      9   -0.8       0       25.6    39.8     64    5.5  OK
-Bumping Ridge    CASCADES   4600     1.7     3.4     50    0.9       4       11.6    18.6     62    0.3  OK
+Paradise         RAINIER    5150     2.0    11.6     17    0.9       7       15.2    30.2     50   -1.7  OK
+Cayuse Pass      RAINIER    5260     2.6     8.1     32    1.6      --         --      --     --   -0.7  OK
+Burnt Mountain   RAINIER    4160     0.1     1.5      7    0.0       0        9.0    18.4     49    0.0  OK
+Corral Pass      RAINIER    5810     3.4     7.1     48    2.1      13        6.3    14.8     43   -2.9  OK
+Dungeness        OLYMPICS   3990     0.0     1.6      0   -1.3       0       17.0    12.6    135    2.4  OK
+Buckinghorse     OLYMPICS   4850     3.6    10.0     36   -1.2       9       34.0    35.2     97    0.2  OK
+Waterhole        OLYMPICS   5010     1.2     5.9     20   -0.4       1       15.6    17.7     88    0.0  OK
+Olallie Meadows  CASCADES   4010     1.4     6.5     22    0.7       4       12.2    34.2     36    0.1  OK
+Stevens Pass     CASCADES   3940     2.1     5.8     36    1.9       7       12.1    26.4     46    0.5  OK
+Stampede Pass    CASCADES   3850     0.5     5.4      9    0.2       4       10.4    21.9     47    0.2  OK
+Elbow Lake       CASCADES   3050     0.2     3.7      5   -0.8       0       26.3    40.3     65    2.9  OK
+Bumping Ridge    CASCADES   4600     1.7     4.0     43    0.7       4       11.8    18.8     63   -0.6  OK
 ------------------------------------------------------------------------------------------------------------------------------------
 MASSIF     STATIONS     SWE  MEDIAN   %MED  CLASS                 WY PRECIP  MEDIAN   %MED
-RAINIER          4      7.4    25.1     29  UNDER 50%                   30.1    62.7     48
-OLYMPICS         3      5.3    16.7     32  UNDER 50%                   66.8    65.0    103
-CASCADES         5      5.9    22.4     26  UNDER 50%                   71.1   139.9     51
-ALL             12     18.6    64.2     29  UNDER 50%                  168.0   267.6     63
+RAINIER          4      8.1    28.3     29  UNDER 50%                   30.5    63.4     48
+OLYMPICS         3      4.8    17.5     27  UNDER 50%                   66.6    65.5    102
+CASCADES         5      5.9    25.4     23  UNDER 50%                   72.8   141.6     51
+ALL             12     18.8    71.2     26  UNDER 50%                  169.9   270.5     63
 
   WATER YEAR 2026 IN REVIEW
 STATION          MASSIF       PEAK  DATE    MEDIAN PEAK  DATE      %MED   MELT-OUT  MEDIAN   DAYS EARLY
@@ -104,5 +105,5 @@ Bumping Ridge    CASCADES     19.9  MAR 15         27.2  APR 06      73   MAY 06
 ====================================================================================================================================
 MESSAGES     NONE
 SOURCES      NWS RADIOSONDES VIA THE IOWA ENVIRONMENTAL MESONET  -  NRCS AWDB (SNOTEL)
-END OF REPORT   4 BALLOON SITES   3332 BALLOONS ON FILE   RETURN CODE 0
+END OF REPORT   4 BALLOON SITES   3336 BALLOONS ON FILE   RETURN CODE 0
 ====================================================================================================================================
