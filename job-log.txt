@@ -1,42 +1,42 @@
-JOB CASCADWX   2026-12-05 12:03:26 UTC
+JOB CASCADWX   2026-12-05 22:20:52 UTC
 HOST           Linux x86_64 · GNU Fortran (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 · Python 3.12.3
-RUN            GitHub Actions run 329 (schedule)
+RUN            GitHub Actions run 330 (schedule)
 
-STEP FETCH      RC=0000   23.35s  timeout 1200 python3 -u fetch_wx.py
-    CASCADIA-WX FETCH  2026-12-05 12:03 UTC  (Pacific date 2026-12-05)
+STEP FETCH      RC=0004  1002.41s  timeout 1200 python3 -u fetch_wx.py
+    CASCADIA-WX FETCH  2026-12-05 22:20 UTC  (Pacific date 2026-12-05)
     NRCS SNOTEL
       679:WA:SNTL  Paradise          430 days, last 2026-12-04
       1085:WA:SNTL Cayuse Pass       430 days, last 2026-12-04
-      942:WA:SNTL  Burnt Mountain    430 days, last 2026-12-04
-      418:WA:SNTL  Corral Pass       430 days, last 2026-12-04
-      943:WA:SNTL  Dungeness         430 days, last 2026-12-04
-      1107:WA:SNTL Buckinghorse      430 days, last 2026-12-04
-      974:WA:SNTL  Waterhole         430 days, last 2026-12-04
-      672:WA:SNTL  Olallie Meadows   430 days, last 2026-12-04
-      791:WA:SNTL  Stevens Pass      430 days, last 2026-12-04
-      788:WA:SNTL  Stampede Pass     430 days, last 2026-12-04
-      910:WA:SNTL  Elbow Lake        430 days, last 2026-12-04
-      375:WA:SNTL  Bumping Ridge     430 days, last 2026-12-04
+      942:WA:SNTL  Burnt Mountain   FAILED (The read operation timed out); kept 430 days from the last run, last 2026-12-04
+      418:WA:SNTL  Corral Pass      FAILED (The read operation timed out); kept 430 days from the last run, last 2026-12-04
+      943:WA:SNTL  Dungeness        FAILED (HTTP Error 500: Internal Server Error); kept 430 days from the last run, last 2026-12-04
+      1107:WA:SNTL Buckinghorse     FAILED (HTTP Error 504: Gateway Time-out); kept 430 days from the last run, last 2026-12-04
+      974:WA:SNTL  Waterhole        FAILED (HTTP Error 504: Gateway Time-out); kept 430 days from the last run, last 2026-12-04
+      672:WA:SNTL  Olallie Meadows  FAILED (The read operation timed out); kept 430 days from the last run, last 2026-12-04
+      791:WA:SNTL  Stevens Pass     FAILED (HTTP Error 500: Internal Server Error); kept 430 days from the last run, last 2026-12-04
+      788:WA:SNTL  Stampede Pass    FAILED (HTTP Error 504: Gateway Time-out); kept 430 days from the last run, last 2026-12-04
+      910:WA:SNTL  Elbow Lake       FAILED (The read operation timed out); kept 430 days from the last run, last 2026-12-04
+      375:WA:SNTL  Bumping Ridge    FAILED (HTTP Error 500: Internal Server Error); kept 430 days from the last run, last 2026-12-04
       wrote 5160 station-days to snotel_daily.csv
     NWS radiosondes
-      KUIL  Quillayute    19 soundings since 2026-11-25 12Z, latest 2026120500
-      KSLE  Salem         19 soundings since 2026-11-25 12Z, latest 2026120500
-      KMFR  Medford       18 soundings since 2026-11-25 12Z, latest 2026120500
-      KOTX  Spokane       18 soundings since 2026-11-25 12Z, latest 2026120500
+      KUIL  Quillayute    20 soundings since 2026-11-25 22Z, latest 2026120512
+      KSLE  Salem         20 soundings since 2026-11-25 22Z, latest 2026120512
+      KMFR  Medford       19 soundings since 2026-11-25 22Z, latest 2026120512
+      KOTX  Spokane       19 soundings since 2026-11-25 22Z, latest 2026120512
 
-STEP COMPILE    RC=0000    4.52s  gfortran -O2 -o cascadia-wx CWX_PHYS.f90 CASCADIA-WX.f90
+STEP COMPILE    RC=0000    4.50s  gfortran -O2 -o cascadia-wx CWX_PHYS.f90 CASCADIA-WX.f90
 
 STEP NORMALS    skipped: normals.csv is current (see normals-log.txt)
 
-STEP CASCADWX   RC=0000    0.25s  timeout 300 ./cascadia-wx
-    CWX000I CASCADIA-WX V3.0 STARTED 2026-12-05 12:03:54
+STEP CASCADWX   RC=0000    0.20s  timeout 300 ./cascadia-wx
+    CWX000I CASCADIA-WX V3.0 STARTED 2026-12-05 22:37:39
     CWX001I BALLOON SITES ..............     4
     CWX002I NORMALS LOADED (SITE-DAYS) .  1464
-    CWX004I SOUNDINGS READ .............    74
-    CWX005I SOUNDINGS ON FILE ..........  3360
+    CWX004I SOUNDINGS READ .............    78
+    CWX005I SOUNDINGS ON FILE ..........  3364
     CWX003I SNOTEL STATION-DAYS .........  5160
     CWX006I REPORT WRITTEN: cascadia-wx-report.txt
     CWX007I RESULTS WRITTEN: air.csv upper_air.csv sounding_series.csv summary.csv
     CWX999I CASCADIA-WX V3.0 ENDED  RC= 0
 
-JOB CASCADWX   ENDED  MAXCC=0000  28.2s
+JOB CASCADWX   ENDED  MAXCC=0004  1007.2s
