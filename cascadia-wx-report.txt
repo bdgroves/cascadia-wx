@@ -1,5 +1,5 @@
 ====================================================================================================================================
-CASCADIA-WX V3.0                     PACIFIC NORTHWEST UPPER AIR AND SNOWPACK                             RUN 2026-12-16 14:28 UTC
+CASCADIA-WX V3.0                     PACIFIC NORTHWEST UPPER AIR AND SNOWPACK                             RUN 2026-12-16 22:39 UTC
                                      QUILLAYUTE - SALEM - MEDFORD - SPOKANE   RAINIER - OLYMPICS - CASCADES
 WATER YEAR 2027                                                    NORMALS: 1991-2020 (BALLOONS AND NRCS)
 ====================================================================================================================================
@@ -68,23 +68,23 @@ SECTION VI   SNOWPACK    NRCS SNOTEL, 12 STATIONS, AGAINST NRCS 1991-2020 MEDIAN
 STATION          MASSIF     ELEV    SWE  MEDIAN   %MED  7-DAY   DEPTH   WY PRECIP  MEDIAN   %MED   TAVG  STATUS
 ------------------------------------------------------------------------------------------------------------------------------------
 Paradise         RAINIER    5150     9.4    18.8     50    5.6      36       25.6    39.0     66   -4.2  OK
-Cayuse Pass      RAINIER    5260     6.2    13.8     45    2.7      --         --      --     --   -2.9  OK
+Cayuse Pass      RAINIER    5260     6.2    13.8     45    2.7      30         --    24.0     --   -2.9  OK
 Burnt Mountain   RAINIER    4160     1.9     3.5     54    1.8       3       13.9    22.2     63   -1.8  OK
-Corral Pass      RAINIER    5810      --      --     --     --      --         --      --     --     --  STALE (DEC 14)
+Corral Pass      RAINIER    5810     8.5    10.0     85    3.9      37       10.6    18.0     59     --  OK
 Dungeness        OLYMPICS   3990     0.5     2.0     25    0.5       1       19.1    19.6     97   -1.0  OK
 Buckinghorse     OLYMPICS   4850     6.4    17.0     38    2.6      26       44.7    50.8     88   -2.2  OK
 Waterhole        OLYMPICS   5010     4.8     9.8     49    3.4      21       20.8    25.4     82   -3.1  OK
 Olallie Meadows  CASCADES   4010     4.6    13.3     35    3.2      13       21.7    38.2     57   -1.9  OK
 Stevens Pass     CASCADES   3940     7.0    10.2     69    4.2      28       20.6    31.4     66   -2.3  OK
 Stampede Pass    CASCADES   3850     2.1     9.4     22    1.7      12       16.5    26.8     62   -1.7  OK
-Elbow Lake       CASCADES   3050     3.2     8.3     39    2.8      --       38.4    50.5     76    0.4  OK
+Elbow Lake       CASCADES   3050     3.2     8.3     39    2.8       9       38.4    50.5     76    0.4  OK
 Bumping Ridge    CASCADES   4600     3.4     7.5     45    1.2      12       16.1    22.9     70   -3.1  OK
 ------------------------------------------------------------------------------------------------------------------------------------
 MASSIF     STATIONS     SWE  MEDIAN   %MED  CLASS                 WY PRECIP  MEDIAN   %MED
-RAINIER          3     17.5    36.1     48  UNDER 50%                   39.5    61.2     65
+RAINIER          4     26.0    46.1     56  50-69%                      50.1    79.2     63
 OLYMPICS         3     11.7    28.8     41  UNDER 50%                   84.6    95.8     88
 CASCADES         5     20.3    48.7     42  UNDER 50%                  113.3   169.8     67
-ALL             11     49.5   113.6     44  UNDER 50%                  237.4   326.8     73
+ALL             12     58.0   123.6     47  UNDER 50%                  248.0   344.8     72
 
   WATER YEAR 2026 IN REVIEW
 STATION          MASSIF       PEAK  DATE    MEDIAN PEAK  DATE      %MED   MELT-OUT  MEDIAN   DAYS EARLY
@@ -103,8 +103,7 @@ Bumping Ridge    CASCADES     19.9  MAR 15         27.2  APR 06      73   MAY 06
   ALL STATIONS: SUM OF PEAKS 262.0 IN, SUM OF MEDIAN PEAKS 507.6 IN = 52% OF MEDIAN
 
 ====================================================================================================================================
-MESSAGES
-  CWX013W Corral Pass: LAST DATA 2026-12-14
+MESSAGES     NONE
 SOURCES      NWS RADIOSONDES VIA THE IOWA ENVIRONMENTAL MESONET  -  NRCS AWDB (SNOTEL)
-END OF REPORT   4 BALLOON SITES   3450 BALLOONS ON FILE   RETURN CODE 4
+END OF REPORT   4 BALLOON SITES   3450 BALLOONS ON FILE   RETURN CODE 0
 ====================================================================================================================================
