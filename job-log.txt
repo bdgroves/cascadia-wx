@@ -1,9 +1,9 @@
-JOB CASCADWX   2026-12-29 11:07:20 UTC
+JOB CASCADWX   2026-12-29 21:51:47 UTC
 HOST           Linux x86_64 · GNU Fortran (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 · Python 3.12.3
-RUN            GitHub Actions run 377 (schedule)
+RUN            GitHub Actions run 378 (schedule)
 
-STEP FETCH      RC=0000   25.14s  timeout 1200 python3 -u fetch_wx.py
-    CASCADIA-WX FETCH  2026-12-29 11:07 UTC  (Pacific date 2026-12-29)
+STEP FETCH      RC=0000   75.27s  timeout 1200 python3 -u fetch_wx.py
+    CASCADIA-WX FETCH  2026-12-29 21:51 UTC  (Pacific date 2026-12-29)
     NRCS SNOTEL
       679:WA:SNTL  Paradise          454 days, last 2026-12-28
       1085:WA:SNTL Cayuse Pass       454 days, last 2026-12-28
@@ -12,32 +12,31 @@ STEP FETCH      RC=0000   25.14s  timeout 1200 python3 -u fetch_wx.py
       943:WA:SNTL  Dungeness         454 days, last 2026-12-28
       1107:WA:SNTL Buckinghorse      454 days, last 2026-12-28
       974:WA:SNTL  Waterhole         454 days, last 2026-12-28
-      672:WA:SNTL  Olallie Meadows   453 days, last 2026-12-27
+      672:WA:SNTL  Olallie Meadows   454 days, last 2026-12-28
       791:WA:SNTL  Stevens Pass      454 days, last 2026-12-28
       788:WA:SNTL  Stampede Pass     454 days, last 2026-12-28
       910:WA:SNTL  Elbow Lake        454 days, last 2026-12-28
       375:WA:SNTL  Bumping Ridge     454 days, last 2026-12-28
-      wrote 5447 station-days to snotel_daily.csv
+      wrote 5448 station-days to snotel_daily.csv
     NWS radiosondes
-      KUIL  Quillayute    20 soundings since 2026-12-19 11Z, latest 2026122900
-      KSLE  Salem         20 soundings since 2026-12-19 11Z, latest 2026122900
-      KMFR  Medford       20 soundings since 2026-12-19 11Z, latest 2026122900
-      KOTX  Spokane       19 soundings since 2026-12-19 11Z, latest 2026122900
+      KUIL  Quillayute    20 soundings since 2026-12-19 21Z, latest 2026122912
+      KSLE  Salem         20 soundings since 2026-12-19 21Z, latest 2026122912
+      KMFR  Medford       20 soundings since 2026-12-19 21Z, latest 2026122912
+      KOTX  Spokane       19 soundings since 2026-12-19 21Z, latest 2026122912
 
-STEP COMPILE    RC=0000    3.54s  gfortran -O2 -o cascadia-wx CWX_PHYS.f90 CASCADIA-WX.f90
+STEP COMPILE    RC=0000    5.07s  gfortran -O2 -o cascadia-wx CWX_PHYS.f90 CASCADIA-WX.f90
 
 STEP NORMALS    skipped: normals.csv is current (see normals-log.txt)
 
-STEP CASCADWX   RC=0004    0.20s  timeout 300 ./cascadia-wx
-    CWX000I CASCADIA-WX V3.0 STARTED 2026-12-29 11:07:49
+STEP CASCADWX   RC=0000    0.38s  timeout 300 ./cascadia-wx
+    CWX000I CASCADIA-WX V3.0 STARTED 2026-12-29 21:53:08
     CWX001I BALLOON SITES ..............     4
     CWX002I NORMALS LOADED (SITE-DAYS) .  1464
     CWX004I SOUNDINGS READ .............    79
-    CWX005I SOUNDINGS ON FILE ..........  3549
-    CWX003I SNOTEL STATION-DAYS .........  5447
+    CWX005I SOUNDINGS ON FILE ..........  3553
+    CWX003I SNOTEL STATION-DAYS .........  5448
     CWX006I REPORT WRITTEN: cascadia-wx-report.txt
     CWX007I RESULTS WRITTEN: air.csv upper_air.csv sounding_series.csv summary.csv
-    CWX013W Olallie Meadows: LAST DATA 2026-12-27
-    CWX999I CASCADIA-WX V3.0 ENDED  RC= 4
+    CWX999I CASCADIA-WX V3.0 ENDED  RC= 0
 
-JOB CASCADWX   ENDED  MAXCC=0004  28.9s
+JOB CASCADWX   ENDED  MAXCC=0000  80.8s
