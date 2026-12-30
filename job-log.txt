@@ -1,42 +1,42 @@
-JOB CASCADWX   2026-12-29 21:51:47 UTC
+JOB CASCADWX   2026-12-30 10:50:06 UTC
 HOST           Linux x86_64 · GNU Fortran (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 · Python 3.12.3
-RUN            GitHub Actions run 378 (schedule)
+RUN            GitHub Actions run 379 (schedule)
 
-STEP FETCH      RC=0000   75.27s  timeout 1200 python3 -u fetch_wx.py
-    CASCADIA-WX FETCH  2026-12-29 21:51 UTC  (Pacific date 2026-12-29)
+STEP FETCH      RC=0000   56.89s  timeout 1200 python3 -u fetch_wx.py
+    CASCADIA-WX FETCH  2026-12-30 10:50 UTC  (Pacific date 2026-12-30)
     NRCS SNOTEL
-      679:WA:SNTL  Paradise          454 days, last 2026-12-28
-      1085:WA:SNTL Cayuse Pass       454 days, last 2026-12-28
-      942:WA:SNTL  Burnt Mountain    454 days, last 2026-12-28
-      418:WA:SNTL  Corral Pass       454 days, last 2026-12-28
-      943:WA:SNTL  Dungeness         454 days, last 2026-12-28
-      1107:WA:SNTL Buckinghorse      454 days, last 2026-12-28
-      974:WA:SNTL  Waterhole         454 days, last 2026-12-28
-      672:WA:SNTL  Olallie Meadows   454 days, last 2026-12-28
-      791:WA:SNTL  Stevens Pass      454 days, last 2026-12-28
-      788:WA:SNTL  Stampede Pass     454 days, last 2026-12-28
-      910:WA:SNTL  Elbow Lake        454 days, last 2026-12-28
-      375:WA:SNTL  Bumping Ridge     454 days, last 2026-12-28
-      wrote 5448 station-days to snotel_daily.csv
+      679:WA:SNTL  Paradise          455 days, last 2026-12-29
+      1085:WA:SNTL Cayuse Pass       455 days, last 2026-12-29
+      942:WA:SNTL  Burnt Mountain    455 days, last 2026-12-29
+      418:WA:SNTL  Corral Pass       455 days, last 2026-12-29
+      943:WA:SNTL  Dungeness         455 days, last 2026-12-29
+      1107:WA:SNTL Buckinghorse      455 days, last 2026-12-29
+      974:WA:SNTL  Waterhole         455 days, last 2026-12-29
+      672:WA:SNTL  Olallie Meadows   455 days, last 2026-12-29
+      791:WA:SNTL  Stevens Pass      455 days, last 2026-12-29
+      788:WA:SNTL  Stampede Pass     455 days, last 2026-12-29
+      910:WA:SNTL  Elbow Lake        455 days, last 2026-12-29
+      375:WA:SNTL  Bumping Ridge     455 days, last 2026-12-29
+      wrote 5460 station-days to snotel_daily.csv
     NWS radiosondes
-      KUIL  Quillayute    20 soundings since 2026-12-19 21Z, latest 2026122912
-      KSLE  Salem         20 soundings since 2026-12-19 21Z, latest 2026122912
-      KMFR  Medford       20 soundings since 2026-12-19 21Z, latest 2026122912
-      KOTX  Spokane       19 soundings since 2026-12-19 21Z, latest 2026122912
+      KUIL  Quillayute    20 soundings since 2026-12-20 10Z, latest 2026123000
+      KSLE  Salem         20 soundings since 2026-12-20 10Z, latest 2026123000
+      KMFR  Medford       20 soundings since 2026-12-20 10Z, latest 2026123000
+      KOTX  Spokane       19 soundings since 2026-12-20 10Z, latest 2026123000
 
-STEP COMPILE    RC=0000    5.07s  gfortran -O2 -o cascadia-wx CWX_PHYS.f90 CASCADIA-WX.f90
+STEP COMPILE    RC=0000    3.79s  gfortran -O2 -o cascadia-wx CWX_PHYS.f90 CASCADIA-WX.f90
 
 STEP NORMALS    skipped: normals.csv is current (see normals-log.txt)
 
-STEP CASCADWX   RC=0000    0.38s  timeout 300 ./cascadia-wx
-    CWX000I CASCADIA-WX V3.0 STARTED 2026-12-29 21:53:08
+STEP CASCADWX   RC=0000    0.15s  timeout 300 ./cascadia-wx
+    CWX000I CASCADIA-WX V3.0 STARTED 2026-12-30 10:51:07
     CWX001I BALLOON SITES ..............     4
     CWX002I NORMALS LOADED (SITE-DAYS) .  1464
     CWX004I SOUNDINGS READ .............    79
-    CWX005I SOUNDINGS ON FILE ..........  3553
-    CWX003I SNOTEL STATION-DAYS .........  5448
+    CWX005I SOUNDINGS ON FILE ..........  3557
+    CWX003I SNOTEL STATION-DAYS .........  5460
     CWX006I REPORT WRITTEN: cascadia-wx-report.txt
     CWX007I RESULTS WRITTEN: air.csv upper_air.csv sounding_series.csv summary.csv
     CWX999I CASCADIA-WX V3.0 ENDED  RC= 0
 
-JOB CASCADWX   ENDED  MAXCC=0000  80.8s
+JOB CASCADWX   ENDED  MAXCC=0000  60.9s
