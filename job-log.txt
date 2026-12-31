@@ -1,42 +1,43 @@
-JOB CASCADWX   2026-12-30 21:27:40 UTC
+JOB CASCADWX   2026-12-31 11:04:16 UTC
 HOST           Linux x86_64 · GNU Fortran (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 · Python 3.12.3
-RUN            GitHub Actions run 380 (schedule)
+RUN            GitHub Actions run 381 (schedule)
 
-STEP FETCH      RC=0000   58.02s  timeout 1200 python3 -u fetch_wx.py
-    CASCADIA-WX FETCH  2026-12-30 21:27 UTC  (Pacific date 2026-12-30)
+STEP FETCH      RC=0000   54.74s  timeout 1200 python3 -u fetch_wx.py
+    CASCADIA-WX FETCH  2026-12-31 11:04 UTC  (Pacific date 2026-12-31)
     NRCS SNOTEL
-      679:WA:SNTL  Paradise          455 days, last 2026-12-29
-      1085:WA:SNTL Cayuse Pass       455 days, last 2026-12-29
-      942:WA:SNTL  Burnt Mountain    455 days, last 2026-12-29
-      418:WA:SNTL  Corral Pass       455 days, last 2026-12-29
-      943:WA:SNTL  Dungeness         455 days, last 2026-12-29
-      1107:WA:SNTL Buckinghorse      455 days, last 2026-12-29
-      974:WA:SNTL  Waterhole         455 days, last 2026-12-29
-      672:WA:SNTL  Olallie Meadows   455 days, last 2026-12-29
-      791:WA:SNTL  Stevens Pass      455 days, last 2026-12-29
-      788:WA:SNTL  Stampede Pass     455 days, last 2026-12-29
-      910:WA:SNTL  Elbow Lake        455 days, last 2026-12-29
-      375:WA:SNTL  Bumping Ridge     455 days, last 2026-12-29
-      wrote 5460 station-days to snotel_daily.csv
+      679:WA:SNTL  Paradise          456 days, last 2026-12-30
+      1085:WA:SNTL Cayuse Pass       456 days, last 2026-12-30
+      942:WA:SNTL  Burnt Mountain    456 days, last 2026-12-30
+      418:WA:SNTL  Corral Pass       456 days, last 2026-12-30
+      943:WA:SNTL  Dungeness         456 days, last 2026-12-30
+      1107:WA:SNTL Buckinghorse      456 days, last 2026-12-30
+      974:WA:SNTL  Waterhole         456 days, last 2026-12-30
+      672:WA:SNTL  Olallie Meadows   456 days, last 2026-12-30
+      791:WA:SNTL  Stevens Pass      456 days, last 2026-12-30
+      788:WA:SNTL  Stampede Pass     456 days, last 2026-12-30
+      910:WA:SNTL  Elbow Lake        456 days, last 2026-12-30
+      375:WA:SNTL  Bumping Ridge     456 days, last 2026-12-30
+      wrote 5472 station-days to snotel_daily.csv
     NWS radiosondes
-      KUIL  Quillayute    20 soundings since 2026-12-20 21Z, latest 2026123012
-      KSLE  Salem         20 soundings since 2026-12-20 21Z, latest 2026123012
-      KMFR  Medford       20 soundings since 2026-12-20 21Z, latest 2026123012
-      KOTX  Spokane       19 soundings since 2026-12-20 21Z, latest 2026123012
+      KUIL  Quillayute    20 soundings since 2026-12-21 11Z, latest 2026123100
+      KSLE  Salem         20 soundings since 2026-12-21 11Z, latest 2026123100
+      KMFR  Medford       20 soundings since 2026-12-21 11Z, latest 2026123100
+      KOTX  Spokane       19 soundings since 2026-12-21 11Z, latest 2026123100
 
-STEP COMPILE    RC=0000    3.66s  gfortran -O2 -o cascadia-wx CWX_PHYS.f90 CASCADIA-WX.f90
+STEP COMPILE    RC=0000    2.52s  gfortran -O2 -o cascadia-wx CWX_PHYS.f90 CASCADIA-WX.f90
 
 STEP NORMALS    skipped: normals.csv is current (see normals-log.txt)
 
-STEP CASCADWX   RC=0000    0.17s  timeout 300 ./cascadia-wx
-    CWX000I CASCADIA-WX V3.0 STARTED 2026-12-30 21:28:42
+STEP CASCADWX   RC=0004    0.14s  timeout 300 ./cascadia-wx
+    CWX000I CASCADIA-WX V3.0 STARTED 2026-12-31 11:05:13
     CWX001I BALLOON SITES ..............     4
     CWX002I NORMALS LOADED (SITE-DAYS) .  1464
     CWX004I SOUNDINGS READ .............    79
-    CWX005I SOUNDINGS ON FILE ..........  3561
-    CWX003I SNOTEL STATION-DAYS .........  5460
+    CWX005I SOUNDINGS ON FILE ..........  3565
+    CWX003I SNOTEL STATION-DAYS .........  5472
     CWX006I REPORT WRITTEN: cascadia-wx-report.txt
     CWX007I RESULTS WRITTEN: air.csv upper_air.csv sounding_series.csv summary.csv
-    CWX999I CASCADIA-WX V3.0 ENDED  RC= 0
+    CWX017W Medford: LATEST BALLOON ENDS BELOW 300 HPA, NO IVT
+    CWX999I CASCADIA-WX V3.0 ENDED  RC= 4
 
-JOB CASCADWX   ENDED  MAXCC=0000  61.9s
+JOB CASCADWX   ENDED  MAXCC=0004  57.4s
