@@ -1,9 +1,9 @@
-JOB CASCADWX   2027-01-01 11:12:09 UTC
+JOB CASCADWX   2027-01-01 21:42:58 UTC
 HOST           Linux x86_64 · GNU Fortran (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 · Python 3.12.3
-RUN            GitHub Actions run 383 (schedule)
+RUN            GitHub Actions run 384 (schedule)
 
-STEP FETCH      RC=0000   33.58s  timeout 1200 python3 -u fetch_wx.py
-    CASCADIA-WX FETCH  2027-01-01 11:12 UTC  (Pacific date 2027-01-01)
+STEP FETCH      RC=0000  107.84s  timeout 1200 python3 -u fetch_wx.py
+    CASCADIA-WX FETCH  2027-01-01 21:42 UTC  (Pacific date 2027-01-01)
     NRCS SNOTEL
       679:WA:SNTL  Paradise          457 days, last 2026-12-31
       1085:WA:SNTL Cayuse Pass       457 days, last 2026-12-31
@@ -19,21 +19,21 @@ STEP FETCH      RC=0000   33.58s  timeout 1200 python3 -u fetch_wx.py
       375:WA:SNTL  Bumping Ridge     456 days, last 2026-12-30
       wrote 5481 station-days to snotel_daily.csv
     NWS radiosondes
-      KUIL  Quillayute    20 soundings since 2026-12-22 11Z, latest 2027010100
-      KSLE  Salem         20 soundings since 2026-12-22 11Z, latest 2027010100
-      KMFR  Medford       20 soundings since 2026-12-22 11Z, latest 2027010100
-      KOTX  Spokane       19 soundings since 2026-12-22 11Z, latest 2027010100
+      KUIL  Quillayute    20 soundings since 2026-12-22 21Z, latest 2027010112
+      KSLE  Salem         20 soundings since 2026-12-22 21Z, latest 2027010112
+      KMFR  Medford       19 soundings since 2026-12-22 21Z, latest 2027010100
+      KOTX  Spokane       19 soundings since 2026-12-22 21Z, latest 2027010112
 
-STEP COMPILE    RC=0000    3.43s  gfortran -O2 -o cascadia-wx CWX_PHYS.f90 CASCADIA-WX.f90
+STEP COMPILE    RC=0000    7.93s  gfortran -O2 -o cascadia-wx CWX_PHYS.f90 CASCADIA-WX.f90
 
 STEP NORMALS    skipped: normals.csv is current (see normals-log.txt)
 
-STEP CASCADWX   RC=0004    0.14s  timeout 300 ./cascadia-wx
-    CWX000I CASCADIA-WX V3.0 STARTED 2027-01-01 11:12:46
+STEP CASCADWX   RC=0004    0.23s  timeout 300 ./cascadia-wx
+    CWX000I CASCADIA-WX V3.0 STARTED 2027-01-01 21:44:54
     CWX001I BALLOON SITES ..............     4
     CWX002I NORMALS LOADED (SITE-DAYS) .  1464
-    CWX004I SOUNDINGS READ .............    79
-    CWX005I SOUNDINGS ON FILE ..........  3573
+    CWX004I SOUNDINGS READ .............    78
+    CWX005I SOUNDINGS ON FILE ..........  3576
     CWX003I SNOTEL STATION-DAYS .........  5481
     CWX006I REPORT WRITTEN: cascadia-wx-report.txt
     CWX007I RESULTS WRITTEN: air.csv upper_air.csv sounding_series.csv summary.csv
@@ -42,4 +42,4 @@ STEP CASCADWX   RC=0004    0.14s  timeout 300 ./cascadia-wx
     CWX013W Bumping Ridge: LAST DATA 2026-12-30
     CWX999I CASCADIA-WX V3.0 ENDED  RC= 4
 
-JOB CASCADWX   ENDED  MAXCC=0004  37.2s
+JOB CASCADWX   ENDED  MAXCC=0004  116.0s
